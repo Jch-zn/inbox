@@ -1,0 +1,21 @@
+[Unit]
+Description=Inbox M4 LLM classification worker
+After=network.target
+
+[Service]
+Type=simple
+User=inbox
+Group=inbox
+WorkingDirectory=/opt/inbox/backend
+EnvironmentFile=/opt/inbox/backend/.env
+ExecStart=/opt/inbox/backend/.venv/bin/python -m app.worker
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/inbox/data
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#3a3a3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <!-- 收件箱托盘 -->
+  <path d="M10 38 L20 38 L24 44 L40 44 L44 38 L54 38 L54 52 L10 52 Z" fill="#fafafa"/>
+  <!-- 信件滑入槽 -->
+  <rect x="16" y="14" width="32" height="22" rx="3" fill="#fafafa"/>
+  <path d="M16 16 L32 28 L48 16" stroke="#1a1a1a" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 强调点 -->
+  <circle cx="48" cy="48" r="4" fill="#b8463d"/>
+</svg>

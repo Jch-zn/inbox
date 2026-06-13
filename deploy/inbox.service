@@ -1,0 +1,24 @@
+[Unit]
+Description=Inbox personal server
+After=network.target
+
+[Service]
+Type=simple
+User=inbox
+Group=inbox
+WorkingDirectory=/opt/inbox/backend
+EnvironmentFile=/opt/inbox/backend/.env
+ExecStart=/opt/inbox/backend/.venv/bin/python -m uvicorn app.main:app \
+  --host 127.0.0.1 --port 8000 \
+  --workers 1 \
+  --no-access-log
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+ReadWritePaths=/opt/inbox/data
+
+[Install]
+WantedBy=multi-user.target

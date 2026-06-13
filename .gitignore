@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+backend/.venv/
+backend/.venv_*
+
+# Environment
+backend/.env
+
+# Database
+*.db
+*.db-wal
+*.db-shm
+
+# Uploads / runtime data
+uploads/
+data/backups/
+data/*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
